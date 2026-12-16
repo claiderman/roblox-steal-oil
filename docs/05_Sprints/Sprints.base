@@ -1,0 +1,42 @@
+filters:
+  and:
+    - 'file.hasTag("tarea")'
+properties:
+  note.estado:
+    displayName: "Estado"
+  note.prioridad:
+    displayName: "Prioridad"
+  note.sprint:
+    displayName: "Sprint"
+  note.tipo:
+    displayName: "Tipo"
+  file.name:
+    displayName: "Tarea"
+views:
+  - type: table
+    name: "Todas las tareas"
+    order:
+      - file.name
+      - note.estado
+      - note.prioridad
+      - note.sprint
+    sort:
+      - property: note.prioridad
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: kanban
+    name: "Kanban por estado"
+    groupBy:
+      property: note.estado
+      direction: ASC
+    groupOrder:
+      - Pendiente
+      - En progreso
+      - Hecho
+      - Bloqueado
+      - null
+    order:
+      - file.name
+      - note.prioridad
+      - note.sprint

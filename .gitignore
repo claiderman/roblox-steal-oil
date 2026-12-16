@@ -38,3 +38,11 @@ luac.out
 *.i*86
 *.x86_64
 *.hex
+
+# Obsidian (vault = raíz del repo)
+.obsidian/workspace*
+.obsidian/cache*
+.obsidian/plugins/
+.trash/
+docs/99_Adjuntos/*
+!docs/99_Adjuntos/.gitkeep

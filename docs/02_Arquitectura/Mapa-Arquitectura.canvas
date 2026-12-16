@@ -1,0 +1,167 @@
+{
+  "nodes": [
+    {
+      "id": "0f1e2d3c4b5a6978",
+      "type": "text",
+      "x": 0,
+      "y": -280,
+      "width": 920,
+      "height": 150,
+      "text": "# 🛢️ Rig Raid — Mapa de arquitectura\n**Servidor autoritario · Rojo · ProfileService · Obsidian**\nAbrir [[Home]] para el índice completo.",
+      "color": "3"
+    },
+    {
+      "id": "1a2b3c4d5e6f7089",
+      "type": "file",
+      "x": 0,
+      "y": 0,
+      "width": 280,
+      "height": 200,
+      "file": "docs/02_Arquitectura/Modelo-de-Servidor.md"
+    },
+    {
+      "id": "2b3c4d5e6f70891a",
+      "type": "file",
+      "x": 320,
+      "y": 0,
+      "width": 280,
+      "height": 200,
+      "file": "docs/02_Arquitectura/Flujo-de-Datos.md"
+    },
+    {
+      "id": "819a2b3c4d5e6f70",
+      "type": "file",
+      "x": 640,
+      "y": 0,
+      "width": 280,
+      "height": 200,
+      "file": "docs/04_Escena/Jerarquia-Studio.md"
+    },
+    {
+      "id": "3c4d5e6f70891a2b",
+      "type": "file",
+      "x": 0,
+      "y": 260,
+      "width": 280,
+      "height": 200,
+      "file": "docs/03_Sistemas/DataService.md"
+    },
+    {
+      "id": "4d5e6f70891a2b3c",
+      "type": "file",
+      "x": 320,
+      "y": 260,
+      "width": 280,
+      "height": 200,
+      "file": "docs/03_Sistemas/OilRigService.md"
+    },
+    {
+      "id": "6f70891a2b3c4d5e",
+      "type": "file",
+      "x": 640,
+      "y": 260,
+      "width": 280,
+      "height": 200,
+      "file": "docs/03_Sistemas/OilConfig.md"
+    },
+    {
+      "id": "5e6f70891a2b3c4d",
+      "type": "file",
+      "x": 0,
+      "y": 520,
+      "width": 280,
+      "height": 200,
+      "file": "docs/03_Sistemas/PlayerDataTemplate.md"
+    },
+    {
+      "id": "70891a2b3c4d5e6f",
+      "type": "file",
+      "x": 320,
+      "y": 520,
+      "width": 280,
+      "height": 200,
+      "file": "docs/03_Sistemas/DataController.md"
+    },
+    {
+      "id": "92ab3c4d5e6f7081",
+      "type": "file",
+      "x": 640,
+      "y": 520,
+      "width": 280,
+      "height": 200,
+      "file": "AGENTS.md"
+    }
+  ],
+  "edges": [
+    {
+      "id": "a1b2c3d4e5f60718",
+      "fromNode": "1a2b3c4d5e6f7089",
+      "fromSide": "bottom",
+      "fromEnd": "none",
+      "toNode": "3c4d5e6f70891a2b",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "persistencia"
+    },
+    {
+      "id": "a2b3c4d5e6f60719",
+      "fromNode": "1a2b3c4d5e6f7089",
+      "fromSide": "bottom",
+      "fromEnd": "none",
+      "toNode": "4d5e6f70891a2b3c",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "economía"
+    },
+    {
+      "id": "a3b3c4d5e6f6071a",
+      "fromNode": "2b3c4d5e6f70891a",
+      "fromSide": "right",
+      "fromEnd": "none",
+      "toNode": "819a2b3c4d5e6f70",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "prompts"
+    },
+    {
+      "id": "a4b3c4d5e6f6071b",
+      "fromNode": "3c4d5e6f70891a2b",
+      "fromSide": "bottom",
+      "fromEnd": "none",
+      "toNode": "5e6f70891a2b3c4d",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "PlayerData"
+    },
+    {
+      "id": "a5b3c4d5e6f6071c",
+      "fromNode": "4d5e6f70891a2b3c",
+      "fromSide": "right",
+      "fromEnd": "none",
+      "toNode": "6f70891a2b3c4d5e",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "constantes"
+    },
+    {
+      "id": "a6b3c4d5e6f6071d",
+      "fromNode": "4d5e6f70891a2b3c",
+      "fromSide": "bottom",
+      "fromEnd": "none",
+      "toNode": "70891a2b3c4d5e6f",
+      "toSide": "top",
+      "toEnd": "arrow",
+      "label": "atributos → UI"
+    },
+    {
+      "id": "a7b3c4d5e6f6071e",
+      "fromNode": "70891a2b3c4d5e6f",
+      "fromSide": "right",
+      "fromEnd": "none",
+      "toNode": "92ab3c4d5e6f7081",
+      "toSide": "left",
+      "toEnd": "arrow",
+      "label": "reglas para agentes"
+    }
+  ]
+}
