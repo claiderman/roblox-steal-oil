@@ -46,3 +46,4 @@ luac.out
 .trash/
 docs/99_Adjuntos/*
 !docs/99_Adjuntos/.gitkeep
+.lock
